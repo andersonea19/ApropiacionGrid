@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    padding: 2px;
+    /* width: 1000px; */
+    height: 600px;
+    margin: 1cm auto;
+    background-color: lightskyblue;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.items {
+    border: 2px solid red;
+}

@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: 1cm auto;
+    padding: 2px;
+    width: 700px;
+    height: 700px;
+    background-color: lightblue;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    position: relative;
+}
+
+.items {
+    border: 2px solid white;
+}
+
+.items:nth-child(1) {
+    position: relative;
+}
+
+img, p {
+    grid-column: 2 / 1;
+    grid-row: 2 / 2;
+    position: absolute;
+}
+
+img {
+    width: 200px;
+    z-index: 2;
+    justify-self: center;
+    align-self: center;
+}
+
+p {
+    z-index: 3;
+    align-self: self-end;
+    justify-self: center;
+    font-size: 20px;
+}

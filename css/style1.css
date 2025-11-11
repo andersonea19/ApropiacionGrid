@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    margin: auto;
+    width: 1000px;
+    height: 600px;
+    background-color: chartreuse;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.items {
+    /* width: 60px; */
+    /* height: 50px; */
+    color: chartreuse;
+    border: 3px solid chartreuse;
+    background-color: brown;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    font-size: 2rem;
+}
